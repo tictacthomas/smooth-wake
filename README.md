@@ -7,23 +7,10 @@ A feature-rich Android alarm clock with **Smooth Wake** and **Repeat Alarm** bui
 ## Features
 
 ### 🌙 Smooth Wake
-Plays a soft, 2-second gentle sound (at ~15% volume) at:
-- 40 minutes before alarm
-- 30 minutes before alarm
-- 20 minutes before alarm
-- 10 minutes before alarm
-
-The idea is to wake you naturally during light sleep phases before the full alarm fires.
+Plays a soft, few second gentle sound at a low volume to wake you up only if you are not in deep sleep
 
 ### 🔁 Repeat Alarm (Forced Snooze)
 - Alarm auto-repeats a set number of times at a custom interval
-- To **cancel** the repeats early, you must solve a random math problem (e.g. "What is 38 + 17?")
-- This makes it hard to cancel in a sleepy daze, but possible once alert
-
-### Dismissing
-- The alarm screen requires you to **hold** the dismiss button for **3 full seconds**
-- Back button is disabled
-- No accidental dismissals
 
 ---
 
@@ -64,22 +51,4 @@ The idea is to wake you naturally during light sleep phases before the full alar
 - `VIBRATE` — for haptic feedback
 - `FOREGROUND_SERVICE` — to keep alarm running
 
----
 
-## Usage
-
-1. Tap **+** to add an alarm
-2. Set time using the clock picker
-3. Enable **Smooth Wake** to get pre-alarm gentle sounds
-4. Enable **Repeat Alarm** and set how many times (e.g. 3) and interval (e.g. 5 min)
-5. Tap **SAVE ALARM**
-6. Tap an alarm card to edit it; **long press** to delete
-
----
-
-## Testing Tips
-
-- To test immediately: set the alarm 1-2 minutes in the future
-- To test Smooth Wake: set alarm 41+ minutes away (smooth wake fires at -40, -30, -20, -10 min)
-- To test Repeat Alarm: dismiss the alarm when it rings and watch it re-fire after your set interval
-- To test Cancel Repeats: when the ring screen shows, tap "CANCEL REPEATS" and solve the math problem
